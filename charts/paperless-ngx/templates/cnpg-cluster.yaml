@@ -29,10 +29,16 @@ spec:
   monitoring:
     enablePodMonitor: true
   {{- end }}
-  {{- if .Values.cnpg.backup.enabled }}
+  {{- /* Plugin-based backups (barman-cloud plugin controller) are mutually
+         exclusive with the deprecated native backup.barmanObjectStore path. */}}
+  {{- if and .Values.cnpg.backup.enabled (not .Values.cnpg.plugins) }}
   backup:
     retentionPolicy: {{ .Values.cnpg.backup.retentionPolicy | quote }}
     barmanObjectStore:
       {{- toYaml .Values.cnpg.backup.barmanObjectStore | nindent 6 }}
+  {{- end }}
+  {{- with .Values.cnpg.plugins }}
+  plugins:
+    {{- toYaml . | nindent 4 }}
   {{- end }}
 {{- end }}

@@ -200,6 +200,17 @@ cnpg:
   resources: {}
   monitoring:
     enabled: false
+  ## Plugin-based backups (recommended path). Requires the CNPG plugin
+  ## controller (plugin-barman-cloud) and ObjectStore CRs in the cluster's
+  ## namespace. Mutually exclusive with backup.barmanObjectStore below: when
+  ## `plugins` is non-empty the native backup stanza is NOT rendered.
+  ## Example (barman-cloud plugin controller, WAL archiving enabled):
+  ##   plugins:
+  ##     - name: barman-cloud.cloudnative-pg.io
+  ##       isWALArchiver: true
+  ##       parameters:
+  ##         barmanObjectName: my-cluster-object-store
+  plugins: []
   backup:
     enabled: false
     ## Provide a BarmanObjectStore configuration when enabled, e.g.:
