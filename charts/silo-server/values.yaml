@@ -8,10 +8,10 @@ image:
   repository: ghcr.io/silo-server/silo-server
   pullPolicy: IfNotPresent
   # Upstream publishes no versioned releases (latest/nightly/commit-sha only).
-  # Pinned to the digest of :latest as of 2026-11-23; the Hermes weekly sweep
+  # Pinned to the digest of :latest as of 2026-11-30; the Hermes weekly sweep
   # opens a PR when the digest changes. Set digest (repo@sha256:...) to win.
   digest: ""
-  tag: "latest@sha256:bd8d3a54e1309d031e9369a0690d96e667afe892ec7a0bab70f032dec35a44e8"
+  tag: "latest@sha256:af74bfb12821307e7d09f0bc3c98280b3851a996415a2edf6e487165351b4431"
 
 imagePullSecrets: []
 nameOverride: ""
