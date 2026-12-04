@@ -49,6 +49,9 @@ paperless:
   csrfTrustedOrigins: ""
   ## Additional PAPERLESS_* env vars rendered into the ConfigMap.
   extraEnv: {}
+  # Raw env entries (support valueFrom/secretKeyRef); rendered verbatim into
+  # the paperless container env. Use for values sourced from Secrets.
+  extraEnvRaw: []
 
 ## Initial superuser. If `existingSecret` is set, those keys are used and these
 ## values are ignored.

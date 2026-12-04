@@ -91,3 +91,8 @@ nodeSelector: {}
 tolerations: []
 
 affinity: {}
+
+# Raw passthrough hooks (support valueFrom / configMap / secret volumes)
+extraEnv: []
+extraVolumes: []
+extraVolumeMounts: []

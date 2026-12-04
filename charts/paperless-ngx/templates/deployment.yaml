@@ -93,6 +93,9 @@ spec:
             - configMapRef:
                 name: {{ include "paperless.configMapName" . }}
           env:
+            {{- with .Values.paperless.extraEnvRaw }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
             - name: USERMAP_UID
               value: {{ .Values.podSecurityContext.runAsUser | default 1000 | quote }}
             - name: USERMAP_GID
