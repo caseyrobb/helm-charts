@@ -166,6 +166,31 @@ entries:
       artifacthub.io/changes: https://github.com/usememos/helm/blob/main/CHANGELOG.md
     apiVersion: v2
     appVersion: 26.11.3
+    created: "2026-12-04T01:53:33.91878267Z"
+    description: A Helm chart for Kubernetes
+    digest: c479560314f261dd2b4dbdd0c76b1189145f63960fc00426154b614c6b63935d
+    home: https://github.com/usememos/helm
+    icon: https://raw.githubusercontent.com/usememos/dotcom/main/public/logo.png
+    keywords:
+    - memos
+    - notes
+    - helm
+    maintainers:
+    - email: usememos@gmail.com
+      name: usememos
+    name: memos
+    sources:
+    - https://github.com/usememos/memos
+    - https://github.com/usememos/helm
+    type: application
+    urls:
+    - https://github.com/caseyrobb/helm-charts/releases/download/memos-0.8.0/memos-0.8.0.tgz
+    version: 0.8.0
+  - annotations:
+      artifacthub.io/categories: Productivity
+      artifacthub.io/changes: https://github.com/usememos/helm/blob/main/CHANGELOG.md
+    apiVersion: v2
+    appVersion: 26.11.3
     created: "2026-11-30T17:10:56.609802455Z"
     description: A Helm chart for Kubernetes
     digest: ef0406e606dadac26114aebb31b35a91357a56190b4acab7425005b96fe655e1
@@ -337,6 +362,35 @@ entries:
     - https://github.com/caseyrobb/helm-charts/releases/download/memos-0.2.1/memos-0.2.1.tgz
     version: 0.2.1
   paperless-ngx:
+  - apiVersion: v2
+    appVersion: 3.5.1
+    created: "2026-12-04T01:53:34.05434883Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 28.3.17
+    description: A Helm chart for Paperless-ngx, a community-supported open-source
+      document management system.
+    digest: 15db9fcab857bcd0bc2eb3a89b05fc244daf3dadebdb5a42e52babbbd7b3d6b4
+    home: https://docs.paperless-ngx.com/
+    icon: https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/main/resources/logo/web/png/Logo-Symbol/Black/PNG/Black%20logo%20-%20no%20background.png
+    keywords:
+    - paperless
+    - paperless-ngx
+    - document-management
+    - dms
+    - ocr
+    maintainers:
+    - name: Casey Robb
+      url: https://github.com/paperless-ngx/paperless-ngx
+    name: paperless-ngx
+    sources:
+    - https://github.com/paperless-ngx/paperless-ngx
+    type: application
+    urls:
+    - https://github.com/caseyrobb/helm-charts/releases/download/paperless-ngx-0.12.0/paperless-ngx-0.12.0.tgz
+    version: 0.12.0
   - apiVersion: v2
     appVersion: 3.5.1
     created: "2026-11-30T17:17:16.137704645Z"
@@ -959,4 +1013,4 @@ entries:
     urls:
     - https://caseyrobb.github.io/helm-charts/silo-server-0.4.1.tgz
     version: 0.4.1
-generated: "2026-11-30T17:17:16.137810554Z"
+generated: "2026-12-04T01:53:34.054477544Z"
