@@ -364,6 +364,35 @@ entries:
   paperless-ngx:
   - apiVersion: v2
     appVersion: 3.5.1
+    created: "2026-12-07T16:44:52.602733577Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 28.3.19
+    description: A Helm chart for Paperless-ngx, a community-supported open-source
+      document management system.
+    digest: e83faa0d429717b26e237d1c377e447ff7977d4a0d6175eca71e4451cbcd05b6
+    home: https://docs.paperless-ngx.com/
+    icon: https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/main/resources/logo/web/png/Logo-Symbol/Black/PNG/Black%20logo%20-%20no%20background.png
+    keywords:
+    - paperless
+    - paperless-ngx
+    - document-management
+    - dms
+    - ocr
+    maintainers:
+    - name: Casey Robb
+      url: https://github.com/paperless-ngx/paperless-ngx
+    name: paperless-ngx
+    sources:
+    - https://github.com/paperless-ngx/paperless-ngx
+    type: application
+    urls:
+    - https://github.com/caseyrobb/helm-charts/releases/download/paperless-ngx-0.12.1/paperless-ngx-0.12.1.tgz
+    version: 0.12.1
+  - apiVersion: v2
+    appVersion: 3.5.1
     created: "2026-12-04T01:53:34.05434883Z"
     dependencies:
     - condition: redis.enabled
@@ -775,6 +804,22 @@ entries:
   silo-server:
   - apiVersion: v2
     appVersion: latest
+    created: "2026-12-07T16:44:52.885066663Z"
+    description: A Helm chart for Silo Server - a self-hosted media server for films,
+      series, audiobooks, ebooks, podcasts, and manga
+    digest: 50e46f712ae49ddf924582b8f6ca55823fd02d1d07c5259ea5349f000356fd1f
+    home: https://github.com/Silo-Server/silo-server
+    maintainers:
+    - name: self-hosted
+    name: silo-server
+    sources:
+    - https://github.com/Silo-Server/silo-server
+    type: application
+    urls:
+    - https://github.com/caseyrobb/helm-charts/releases/download/silo-server-0.6.5/silo-server-0.6.5.tgz
+    version: 0.6.5
+  - apiVersion: v2
+    appVersion: latest
     created: "2026-11-30T17:10:57.430962427Z"
     description: A Helm chart for Silo Server - a self-hosted media server for films,
       series, audiobooks, ebooks, podcasts, and manga
@@ -1013,4 +1058,4 @@ entries:
     urls:
     - https://caseyrobb.github.io/helm-charts/silo-server-0.4.1.tgz
     version: 0.4.1
-generated: "2026-12-04T01:53:34.054477544Z"
+generated: "2026-12-07T16:44:52.885179631Z"
